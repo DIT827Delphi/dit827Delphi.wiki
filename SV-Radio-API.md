@@ -16,3 +16,7 @@ Topplistor - metoder för de senaste sändningarna, nyheter och vad andra lyssna
 Trafik - metoder för att hämta trafikinformation
 Viktigt meddelande till allmänheten - metoder för att hämta viktiga meddelanden till allmänheten, VMA
 Cache - kort om outputcache och gruppering av cachetider
+
+Notes:
+
+There is no need to create a profile or any such things, its completely open and does not even limit the amount of requests.
