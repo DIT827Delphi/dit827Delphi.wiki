@@ -1,1 +1,1 @@
-tmp
+[Napster Android SDK](https://github.com/Napster/napster-android-sdk)
