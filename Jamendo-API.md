@@ -40,6 +40,7 @@ albums
 tracks
 
 **Write Methods**
+
 setuser
 fan
 favorite
